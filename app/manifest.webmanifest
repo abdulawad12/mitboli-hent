@@ -1,7 +1,7 @@
 {
   "name": "Mitboli",
   "short_name": "Mitboli",
-  "description": "Meld fejl, følg sager, book lokaler og find alt om din bolig. Demo med opdigtede data.",
+  "description": "Nyheder, fejlmelding, booking og alt om din bolig. Demo med opdigtede data.",
   "lang": "da",
   "dir": "ltr",
   "start_url": "./",
